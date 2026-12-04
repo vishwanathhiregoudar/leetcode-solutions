@@ -1,15 +1,13 @@
 # Stacks
 
-This folder contains Java solutions demonstrating the Last-In, First-Out (LIFO) Stack data structure.
+This folder contains beginner-friendly **C** solutions (alongside preserved Java files) demonstrating the Stack data structure.
 
 ## Problems Included
 
-| # | Problem | Solution | Approach | Time | Space |
-|---|---------|----------|----------|------|-------|
-| 20 | Valid Parentheses | [ValidParentheses.java](ValidParentheses.java) | Stack matching | O(n) | O(n) |
+| LeetCode # | Problem | C Solution | Documentation | Screenshot |
+|---|---|---|---|---|
+| 20 | Valid Parentheses | [valid-parentheses.c](valid-parentheses.c) | [valid-parentheses.md](valid-parentheses.md) | Pending (`valid-parentheses-result.png`) |
 
-## Key Concepts Practiced
+## Preserved Java Files
 
-- LIFO (Last-In, First-Out) ordering
-- Matching nested and sequential delimiters cleanly using a stack
-
+- [ValidParentheses.java](ValidParentheses.java)

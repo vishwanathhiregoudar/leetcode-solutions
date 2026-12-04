@@ -1,3 +1,10 @@
+# Compiled C binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+a.out
+
 # Compiled Java bytecode
 *.class
 
@@ -38,4 +45,3 @@ desktop.ini
 # Virtual machine crash logs
 hs_err_pid*
 replay_pid*
-

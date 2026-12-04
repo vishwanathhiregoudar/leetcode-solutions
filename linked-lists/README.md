@@ -1,17 +1,15 @@
 # Linked Lists
 
-This folder contains Java solutions for classic singly linked list manipulation problems.
+This folder contains beginner-friendly **C** solutions (alongside preserved Java files) for singly linked list problems on LeetCode.
 
 ## Problems Included
 
-| # | Problem | Solution | Approach | Time | Space |
-|---|---------|----------|----------|------|-------|
-| 206 | Reverse Linked List | [ReverseLinkedList.java](ReverseLinkedList.java) | Iterative Three-Pointer Reversal | O(n) | O(1) |
-| 21 | Merge Two Sorted Lists | [MergeTwoSortedLists.java](MergeTwoSortedLists.java) | Dummy Head + Two Pointers | O(n + m) | O(1) |
+| LeetCode # | Problem | C Solution | Documentation | Screenshot |
+|---|---|---|---|---|
+| 206 | Reverse Linked List | [reverse-linked-list.c](reverse-linked-list.c) | [reverse-linked-list.md](reverse-linked-list.md) | Pending (`reverse-linked-list-result.png`) |
+| 21 | Merge Two Sorted Lists | [merge-two-sorted-lists.c](merge-two-sorted-lists.c) | [merge-two-sorted-lists.md](merge-two-sorted-lists.md) | Pending (`merge-two-sorted-lists-result.png`) |
 
-## Key Concepts Practiced
+## Preserved Java Files
 
-- Pointer manipulation (`prev`, `current`, `nextNode`) without losing node references
-- Using a dummy sentinel node to simplify head edge cases
-- In-place node splicing in O(1) extra space
-
+- [ReverseLinkedList.java](ReverseLinkedList.java)
+- [MergeTwoSortedLists.java](MergeTwoSortedLists.java)

@@ -1,18 +1,19 @@
 # Arrays & Strings
 
-This folder contains beginner-friendly Java solutions for foundational array problems on LeetCode.
+This folder contains beginner-friendly **C** solutions (alongside preserved Java files) for foundational array and string problems on LeetCode, organized in order from `01` to `05`.
 
 ## Problems Included
 
-| # | Problem | Solution | Approach | Time | Space |
-|---|---------|----------|----------|------|-------|
-| 1 | Two Sum | [TwoSum.java](TwoSum.java) | HashMap complement lookup | O(n) | O(n) |
-| 26 | Remove Duplicates from Sorted Array | [RemoveDuplicates.java](RemoveDuplicates.java) | Two Pointers (in-place) | O(n) | O(1) |
-| 121 | Best Time to Buy and Sell Stock | [BestTimeToBuyAndSellStock.java](BestTimeToBuyAndSellStock.java) | Single Pass (min price tracking) | O(n) | O(1) |
+| # | LeetCode # | Problem | C Solution | Documentation | Screenshot |
+|---|---|---|---|---|---|
+| 01 | 1 | Two Sum | [01-two-sum.c](01-two-sum.c) | [01-two-sum.md](01-two-sum.md) | Pending (`01-result.png`) |
+| 02 | 344 | Reverse String | [02-reverse-string.c](02-reverse-string.c) | [02-reverse-string.md](02-reverse-string.md) | Pending (`02-result.png`) |
+| 03 | 242 | Valid Anagram | [03-valid-anagram.c](03-valid-anagram.c) | [03-valid-anagram.md](03-valid-anagram.md) | Pending (`03-result.png`) |
+| 04 | 121 | Best Time to Buy and Sell Stock | [04-best-time-to-buy-and-sell-stock.c](04-best-time-to-buy-and-sell-stock.c) | [04-best-time-to-buy-and-sell-stock.md](04-best-time-to-buy-and-sell-stock.md) | Pending (`04-result.png`) |
+| 05 | 14 | Longest Common Prefix | [05-longest-common-prefix.c](05-longest-common-prefix.c) | [05-longest-common-prefix.md](05-longest-common-prefix.md) | Pending (`05-result.png`) |
 
-## Key Concepts Practiced
+## Preserved Java Files
 
-- HashMap for fast O(1) average lookup
-- Two-pointer technique for in-place array updates
-- Greedy single-pass tracking of running minimum and maximum profit
-
+- [TwoSum.java](TwoSum.java)
+- [RemoveDuplicates.java](RemoveDuplicates.java)
+- [BestTimeToBuyAndSellStock.java](BestTimeToBuyAndSellStock.java)

@@ -1,17 +1,15 @@
 # Basic Algorithms
 
-This folder contains Java solutions for core searching algorithms, focusing on Binary Search and its variations.
+This folder contains beginner-friendly **C** solutions (alongside preserved Java files) for Binary Search problems on LeetCode.
 
 ## Problems Included
 
-| # | Problem | Solution | Approach | Time | Space |
-|---|---------|----------|----------|------|-------|
-| 704 | Binary Search | [BinarySearch.java](BinarySearch.java) | Iterative Binary Search | O(log n) | O(1) |
-| 35 | Search Insert Position | [SearchInsertPosition.java](SearchInsertPosition.java) | Binary Search Lower Bound | O(log n) | O(1) |
+| LeetCode # | Problem | C Solution | Documentation | Screenshot |
+|---|---|---|---|---|
+| 704 | Binary Search | [binary-search.c](binary-search.c) | [binary-search.md](binary-search.md) | Pending (`binary-search-result.png`) |
+| 35 | Search Insert Position | [search-insert-position.c](search-insert-position.c) | [search-insert-position.md](search-insert-position.md) | Pending (`search-insert-position-result.png`) |
 
-## Key Concepts Practiced
+## Preserved Java Files
 
-- Divide-and-conquer searching on sorted arrays
-- Avoiding integer overflow using `left + (right - left) / 2`
-- Understanding loop termination invariants (`left` as insertion index)
-
+- [BinarySearch.java](BinarySearch.java)
+- [SearchInsertPosition.java](SearchInsertPosition.java)
