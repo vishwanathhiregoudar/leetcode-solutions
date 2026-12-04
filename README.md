@@ -52,7 +52,21 @@ The main purpose of this repository is to:
 
 ## Topics Covered
 
-1. **[Arrays and Strings](./arrays-strings/)** — Foundational array and string manipulation problems including Two Sum, Reverse String, Valid Anagram, Best Time to Buy and Sell Stock, and Longest Common Prefix.
+1. **[Arrays and Strings](./arrays-strings/)** — Covers core array and string problem-solving techniques:
+   - Array traversal.
+   - Two-pointer technique.
+   - Frequency counting.
+   - Greedy stock profit calculation.
+   - String comparison.
+
+   | # | LeetCode # | Problem | C Solution | Documentation | Screenshot Status |
+   |---|---|---|---|---|---|
+   | 01 | 1 | Two Sum | [01-two-sum.c](./arrays-strings/01-two-sum.c) | [01-two-sum.md](./arrays-strings/01-two-sum.md) | Pending (`01-result.png`) |
+   | 02 | 344 | Reverse String | [02-reverse-string.c](./arrays-strings/02-reverse-string.c) | [02-reverse-string.md](./arrays-strings/02-reverse-string.md) | Pending (`02-result.png`) |
+   | 03 | 242 | Valid Anagram | [03-valid-anagram.c](./arrays-strings/03-valid-anagram.c) | [03-valid-anagram.md](./arrays-strings/03-valid-anagram.md) | Pending (`03-result.png`) |
+   | 04 | 121 | Best Time to Buy and Sell Stock | [04-best-time-to-buy-and-sell-stock.c](./arrays-strings/04-best-time-to-buy-and-sell-stock.c) | [04-best-time-to-buy-and-sell-stock.md](./arrays-strings/04-best-time-to-buy-and-sell-stock.md) | Pending (`04-result.png`) |
+   | 05 | 14 | Longest Common Prefix | [05-longest-common-prefix.c](./arrays-strings/05-longest-common-prefix.c) | [05-longest-common-prefix.md](./arrays-strings/05-longest-common-prefix.md) | Pending (`05-result.png`) |
+
 2. **[Basic Algorithms](./basic-algorithms/)** — Core searching techniques on sorted data including Binary Search and Search Insert Position.
 3. **[Stacks](./stacks/)** — Last-In, First-Out (LIFO) stack-based problem solving demonstrated with Valid Parentheses.
 4. **[Linked Lists](./linked-lists/)** — Singly linked list pointer manipulation including Reverse Linked List and Merge Two Sorted Lists.

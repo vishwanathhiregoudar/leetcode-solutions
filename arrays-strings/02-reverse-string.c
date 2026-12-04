@@ -1,9 +1,19 @@
-#include <stdio.h>
+#include <stddef.h>
 
+/*
+ * LeetCode 344: Reverse String
+ * Reverses the character array s in-place using two pointers.
+ */
 void reverseString(char* s, int sSize) {
+    /* Nothing to reverse if pointer is NULL or length is 0 or 1 */
+    if (s == NULL || sSize <= 1) {
+        return;
+    }
+
     int left = 0;
     int right = sSize - 1;
 
+    /* Swap characters from outer ends moving inward */
     while (left < right) {
         char temp = s[left];
         s[left] = s[right];
@@ -12,15 +22,4 @@ void reverseString(char* s, int sSize) {
         left++;
         right--;
     }
-}
-
-int main(void) {
-    char s[] = {'h', 'e', 'l', 'l', 'o', '\0'};
-    int sSize = 5;
-
-    printf("Input:  \"%s\"\n", s);
-    reverseString(s, sSize);
-    printf("Output: \"%s\"\n", s);
-
-    return 0;
 }

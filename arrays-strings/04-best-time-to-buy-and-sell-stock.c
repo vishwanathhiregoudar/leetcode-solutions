@@ -1,7 +1,12 @@
-#include <stdio.h>
+#include <stddef.h>
 
+/*
+ * LeetCode 121: Best Time to Buy and Sell Stock
+ * Tracks the lowest buying price so far and computes the maximum profit.
+ */
 int maxProfit(int* prices, int pricesSize) {
-    if (pricesSize <= 1) {
+    /* Need at least 2 days to buy and then sell */
+    if (prices == NULL || pricesSize <= 1) {
         return 0;
     }
 
@@ -10,8 +15,10 @@ int maxProfit(int* prices, int pricesSize) {
 
     for (int i = 1; i < pricesSize; i++) {
         if (prices[i] < minPrice) {
+            /* Update the cheapest day to buy */
             minPrice = prices[i];
         } else {
+            /* Calculate profit if sold on day i */
             int profit = prices[i] - minPrice;
             if (profit > bestProfit) {
                 bestProfit = profit;
@@ -20,14 +27,4 @@ int maxProfit(int* prices, int pricesSize) {
     }
 
     return bestProfit;
-}
-
-int main(void) {
-    int prices1[] = {7, 1, 5, 3, 6, 4};
-    printf("Input: [7, 1, 5, 3, 6, 4] -> Max Profit: %d\n", maxProfit(prices1, 6));
-
-    int prices2[] = {7, 6, 4, 3, 1};
-    printf("Input: [7, 6, 4, 3, 1] -> Max Profit: %d\n", maxProfit(prices2, 5));
-
-    return 0;
 }

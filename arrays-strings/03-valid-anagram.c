@@ -1,41 +1,39 @@
 #include <stdbool.h>
-#include <stdio.h>
+#include <stddef.h>
 #include <string.h>
 
+/*
+ * LeetCode 242: Valid Anagram
+ * Returns true if string t is an anagram of string s (lowercase English letters).
+ */
 bool isAnagram(char* s, char* t) {
-    int lenS = (int)strlen(s);
-    int lenT = (int)strlen(t);
+    if (s == NULL || t == NULL) {
+        return false;
+    }
 
+    size_t lenS = strlen(s);
+    size_t lenT = strlen(t);
+
+    /* Strings of different lengths cannot be anagrams */
     if (lenS != lenT) {
         return false;
     }
 
-    int count[26] = {0};
+    /* Frequency array for the 26 lowercase letters 'a' through 'z' */
+    int freq[26] = {0};
 
-    for (int i = 0; i < lenS; i++) {
-        count[s[i] - 'a']++;
-        count[t[i] - 'a']--;
+    /* Increment for s and decrement for t in a single pass */
+    for (size_t i = 0; i < lenS; i++) {
+        freq[s[i] - 'a']++;
+        freq[t[i] - 'a']--;
     }
 
+    /* Every letter count must balance back to zero */
     for (int i = 0; i < 26; i++) {
-        if (count[i] != 0) {
+        if (freq[i] != 0) {
             return false;
         }
     }
 
     return true;
-}
-
-int main(void) {
-    char* s1 = "anagram";
-    char* t1 = "nagaram";
-    printf("Input: s = \"%s\", t = \"%s\" -> Output: %s\n",
-           s1, t1, isAnagram(s1, t1) ? "true" : "false");
-
-    char* s2 = "rat";
-    char* t2 = "car";
-    printf("Input: s = \"%s\", t = \"%s\" -> Output: %s\n",
-           s2, t2, isAnagram(s2, t2) ? "true" : "false");
-
-    return 0;
 }

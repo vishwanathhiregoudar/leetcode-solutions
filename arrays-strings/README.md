@@ -1,10 +1,18 @@
 # Arrays & Strings
 
-This folder contains beginner-friendly **C** solutions (alongside preserved Java files) for foundational array and string problems on LeetCode, organized in order from `01` to `05`.
+This folder contains beginner-friendly **C** solutions (pure LeetCode C function signatures) alongside structured Markdown documentation for five foundational Arrays & Strings problems.
+
+## Topics Covered
+
+- Array traversal
+- Two-pointer technique
+- Frequency counting
+- Greedy stock profit calculation
+- String comparison
 
 ## Problems Included
 
-| # | LeetCode # | Problem | C Solution | Documentation | Screenshot |
+| # | LeetCode # | Problem | C Source Code | Markdown Documentation | Accepted Screenshot |
 |---|---|---|---|---|---|
 | 01 | 1 | Two Sum | [01-two-sum.c](01-two-sum.c) | [01-two-sum.md](01-two-sum.md) | Pending (`01-result.png`) |
 | 02 | 344 | Reverse String | [02-reverse-string.c](02-reverse-string.c) | [02-reverse-string.md](02-reverse-string.md) | Pending (`02-result.png`) |

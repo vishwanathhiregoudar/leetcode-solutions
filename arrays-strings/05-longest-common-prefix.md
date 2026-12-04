@@ -1,40 +1,60 @@
-# 1. Problem Name
-Longest Common Prefix
+# Longest Common Prefix
 
-# 2. LeetCode Problem Number
-LeetCode #14 (Easy)
+## LeetCode Problem Number
+LeetCode #14 (Easy) — Strings
 
-# 3. Problem Description
-Write a function to find the longest common prefix string amongst an array of strings `strs`. If there is no common prefix, return an empty string `""`.
+## Problem Description
+Write a function to find the longest common prefix string among an array of strings `strs` of size `strsSize`. If there is no common prefix, return an empty string `""`.
 
-# 4. Approach / Logic
-1. Assume the entire first string `strs[0]` is our initial candidate prefix, with length `prefixLen = strlen(strs[0])`.
-2. For each subsequent string `strs[i]`, compare characters starting from index `0` as long as `j < prefixLen`, `strs[i][j] != '\0'`, and `strs[0][j] == strs[i][j]`.
-3. Update `prefixLen = j` after each comparison. If `prefixLen` reaches `0`, stop early because no common prefix exists.
-4. Allocate a new string of size `prefixLen + 1`, copy the first `prefixLen` characters from `strs[0]`, append `'\0'`, and return it.
+## Approach and Algorithm
+We compare characters starting from index `0` using the first string as our initial prefix:
+1. Handle empty input arrays by returning a newly allocated `""`.
+2. Initialize `prefixLen = strlen(strs[0])`.
+3. For each remaining string `strs[i]`, count how many leading characters match `strs[0]` up to `prefixLen`.
+4. Shrink `prefixLen` to that match count. If `prefixLen` reaches `0`, stop early.
+5. Allocate `prefixLen + 1` bytes, copy the first `prefixLen` characters of `strs[0]`, append `'\0'`, and return it.
 
-# 5. C Solution Explanation
-- Instead of modifying `strs[0]` directly (which causes crashes if string literals are passed), we track `prefixLen` and allocate a fresh `char*` buffer for the result.
-- `strncpy` copies the exact prefix length, and `result[prefixLen] = '\0'` guarantees proper null-termination in C.
-- `main()` frees the returned string with `free()` after printing.
+## Step-by-Step Explanation
+1. Check if `strs == NULL`, `strsSize <= 0`, or `strs[0] == NULL`. If so, allocate `1` byte containing `'\0'` and return it.
+2. Measure `prefixLen = strlen(strs[0])`.
+3. Loop `i` from `1` to `strsSize - 1`:
+   - If `strs[i] == NULL`, set `prefixLen = 0` and break.
+   - Start `j = 0` and advance `j++` while `j < prefixLen`, `strs[i][j] != '\0'`, and `strs[0][j] == strs[i][j]`.
+   - Update `prefixLen = j`.
+   - If `prefixLen == 0`, break early since no common prefix exists.
+4. Allocate `result = malloc(prefixLen + 1)`.
+5. Copy `prefixLen` bytes from `strs[0]` into `result` using `memcpy` (when `prefixLen > 0`) and set `result[prefixLen] = '\0'`.
+6. Return `result`.
 
-# 6. Time Complexity
-**O(S)** — Where `S` is the sum of all characters across all strings in the array (in the worst case, all strings are identical).
+## C Programming Concepts Used
+- Array of string pointers (`char** strs`)
+- String length and memory copying (`strlen`, `memcpy` from `<string.h>`)
+- Dynamic memory allocation (`malloc` from `<stdlib.h>`)
+- Manual null-termination (`result[prefixLen] = '\0'`)
 
-# 7. Space Complexity
-**O(1)** extra space (or **O(m)** for the returned prefix string of length `m`, where `m` is the prefix length).
-
-# 8. Example Input
+## Example Input
 ```text
 strs = ["flower", "flow", "flight"]
 ```
 
-# 9. Example Output
+## Example Output
 ```text
 "fl"
 ```
 
-# 10. What I Learned
-- Why C string functions should allocate a new buffer rather than mutating input string literals.
-- How to handle null-termination (`'\0'`) manually when using `strncpy`.
+## Time Complexity
+**O(S)** — Where `S` is the total number of characters across all strings in the array (worst case when all strings are identical).
 
+## Space Complexity
+**O(m)** — For the returned prefix string of length `m` (O(1) auxiliary space beyond the output string).
+
+## Important Edge Cases
+- **No common prefix (e.g., `["dog", "racecar", "car"]`):** `prefixLen` shrinks to `0` and returns `""`.
+- **Empty string inside array (e.g., `["abc", "", "ab"]`):** Stops at `j = 0` and returns `""`.
+- **Single string in array (e.g., `["alone"]`):** Loop does not run and returns a copy `"alone"`.
+- **Different string lengths (e.g., `["ab", "a"]`):** `strs[i][j] != '\0'` stops the comparison cleanly at the shorter string's end, returning `"a"`.
+- **Empty input (`strsSize == 0`):** Safely returns an allocated empty string `""`.
+
+## What I Learned
+- How `char**` works in C to represent an array of strings.
+- Why allocating a new buffer with `'\0'` termination is safer than modifying input strings that may be read-only string literals.
