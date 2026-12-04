@@ -1,130 +1,81 @@
 # LeetCode Solutions
 
-Welcome to my **LeetCode Solutions** repository! I am a 2nd-year B.Tech Computer Science Engineering (CSE) student organizing my Data Structures and Algorithms (DSA) practice into a clean, topic-wise **C programming** portfolio.
+This repository contains my personal LeetCode problem-solving practice and coding portfolio using **C programming**. It is maintained as a structured, topic-wise collection of solutions, explanations, and progress tracking to support my learning in Data Structures and Algorithms (DSA).
 
-## Project Objective
+## Student Details
 
-The objective of this repository is to build a structured and beginner-friendly DSA portfolio that:
-- Organizes LeetCode problem solutions by topic (`arrays-strings`, `basic-algorithms`, `linked-lists`, `stacks`).
-- Maintains clean, readable **C** implementations matching LeetCode's expected function signatures.
-- Pairs every solution with clear Markdown notes and real LeetCode Accepted submission screenshots for revision and portfolio review.
+- **Name:** Vishwanath T Hiregoudar
+- **USN:** `[Enter your USN here]`
+- **Course:** Bachelor of Technology (B.Tech)
+- **Branch:** Computer Science and Engineering (CSE)
+- **University:** REVA University, Bengaluru
+- **Year:** 2nd Year
+- **Programming Language:** C
+- **GitHub:** [https://github.com/vishwanathhiregoudar](https://github.com/vishwanathhiregoudar)
 
-## Programming Language
+## Table of Contents
 
-- **C** (Primary language for all topic-wise LeetCode solutions)
-- *(Note: Earlier Java practice files are preserved in their topic folders alongside the C solutions.)*
+1. [Arrays & Strings](./arrays-strings/)
+2. [Basic Algorithms](./basic-algorithms/)
+3. [Stacks](./stacks/)
+4. [Linked Lists](./linked-lists/)
 
-## Three Files Maintained for Every Problem
+## About This Repository
 
-Each LeetCode problem in this repository follows a consistent three-file pattern:
+This repository contains my solutions to selected LeetCode problems implemented using C programming.
 
-1. **`<problem>.c`** — Clean, well-commented C source code following LeetCode's expected function signature (plus a local `main()` driver for testing).
-2. **`<problem>.md`** — Beginner-friendly Markdown documentation covering:
-   - Problem Name & LeetCode Number
-   - Problem Description
-   - Approach / Logic
-   - C Solution Explanation
-   - Time & Space Complexity
-   - Example Input & Output
-   - What I Learned
-3. **`<prefix>-result.png` / `result.png`** — Actual screenshot of the **Accepted** submission on LeetCode *(to be added as each submission is captured; never fabricated)*.
+The repository is organized into topic-wise folders to make solutions easy to find, understand, and maintain.
 
-## Topic-Wise Folder Structure
+Each LeetCode problem contains:
 
-```text
-leetcode-solutions/
-│
-├── arrays-strings/
-│   ├── .gitkeep
-│   ├── 01-two-sum.c
-│   ├── 01-two-sum.md
-│   ├── (01-result.png — Pending)
-│   ├── 02-reverse-string.c
-│   ├── 02-reverse-string.md
-│   ├── (02-result.png — Pending)
-│   ├── 03-valid-anagram.c
-│   ├── 03-valid-anagram.md
-│   ├── (03-result.png — Pending)
-│   ├── 04-best-time-to-buy-and-sell-stock.c
-│   ├── 04-best-time-to-buy-and-sell-stock.md
-│   ├── (04-result.png — Pending)
-│   ├── 05-longest-common-prefix.c
-│   ├── 05-longest-common-prefix.md
-│   └── (05-result.png — Pending)
-│
-├── basic-algorithms/
-│   ├── binary-search.c
-│   ├── binary-search.md
-│   ├── search-insert-position.c
-│   └── search-insert-position.md
-│
-├── linked-lists/
-│   ├── merge-two-sorted-lists.c
-│   ├── merge-two-sorted-lists.md
-│   ├── reverse-linked-list.c
-│   └── reverse-linked-list.md
-│
-├── stacks/
-│   ├── valid-parentheses.c
-│   └── valid-parentheses.md
-│
-├── PROGRESS.md
-└── README.md
-```
+- C source code (`.c`)
+- Markdown documentation (`.md`)
+- LeetCode Accepted submission screenshot (`.png`), where available
 
-## Implemented LeetCode Problems
+For a detailed problem-by-problem completion table, see [PROGRESS.md](./PROGRESS.md).
 
-### Arrays & Strings (`arrays-strings/`)
+## Languages Used
 
-| Order | LeetCode # | Problem | C Solution | Documentation |
-|-------|------------|---------|------------|---------------|
-| 01 | 1 | Two Sum | [01-two-sum.c](arrays-strings/01-two-sum.c) | [01-two-sum.md](arrays-strings/01-two-sum.md) |
-| 02 | 344 | Reverse String | [02-reverse-string.c](arrays-strings/02-reverse-string.c) | [02-reverse-string.md](arrays-strings/02-reverse-string.md) |
-| 03 | 242 | Valid Anagram | [03-valid-anagram.c](arrays-strings/03-valid-anagram.c) | [03-valid-anagram.md](arrays-strings/03-valid-anagram.md) |
-| 04 | 121 | Best Time to Buy and Sell Stock | [04-best-time-to-buy-and-sell-stock.c](arrays-strings/04-best-time-to-buy-and-sell-stock.c) | [04-best-time-to-buy-and-sell-stock.md](arrays-strings/04-best-time-to-buy-and-sell-stock.md) |
-| 05 | 14 | Longest Common Prefix | [05-longest-common-prefix.c](arrays-strings/05-longest-common-prefix.c) | [05-longest-common-prefix.md](arrays-strings/05-longest-common-prefix.md) |
+- **C Programming**
+- **Markdown**
 
-### Basic Algorithms (`basic-algorithms/`)
+## Purpose
 
-| LeetCode # | Problem | C Solution | Documentation |
-|------------|---------|------------|---------------|
-| 704 | Binary Search | [binary-search.c](basic-algorithms/binary-search.c) | [binary-search.md](basic-algorithms/binary-search.md) |
-| 35 | Search Insert Position | [search-insert-position.c](basic-algorithms/search-insert-position.c) | [search-insert-position.md](basic-algorithms/search-insert-position.md) |
+The main purpose of this repository is to:
 
-### Linked Lists (`linked-lists/`)
+- Strengthen problem-solving skills.
+- Practise Data Structures and Algorithms.
+- Improve C programming knowledge.
+- Understand different algorithmic approaches.
+- Maintain a structured coding portfolio.
+- Track my progress in LeetCode.
 
-| LeetCode # | Problem | C Solution | Documentation |
-|------------|---------|------------|---------------|
-| 206 | Reverse Linked List | [reverse-linked-list.c](linked-lists/reverse-linked-list.c) | [reverse-linked-list.md](linked-lists/reverse-linked-list.md) |
-| 21 | Merge Two Sorted Lists | [merge-two-sorted-lists.c](linked-lists/merge-two-sorted-lists.c) | [merge-two-sorted-lists.md](linked-lists/merge-two-sorted-lists.md) |
+## Topics Covered
 
-### Stacks (`stacks/`)
+1. **[Arrays and Strings](./arrays-strings/)** — Foundational array and string manipulation problems including Two Sum, Reverse String, Valid Anagram, Best Time to Buy and Sell Stock, and Longest Common Prefix.
+2. **[Basic Algorithms](./basic-algorithms/)** — Core searching techniques on sorted data including Binary Search and Search Insert Position.
+3. **[Stacks](./stacks/)** — Last-In, First-Out (LIFO) stack-based problem solving demonstrated with Valid Parentheses.
+4. **[Linked Lists](./linked-lists/)** — Singly linked list pointer manipulation including Reverse Linked List and Merge Two Sorted Lists.
 
-| LeetCode # | Problem | C Solution | Documentation |
-|------------|---------|------------|---------------|
-| 20 | Valid Parentheses | [valid-parentheses.c](stacks/valid-parentheses.c) | [valid-parentheses.md](stacks/valid-parentheses.md) |
+## Technologies and Tools
 
-## Technologies Used
-
-- **Programming Language:** C (compiled with GCC / MinGW)
-- **Editor:** Visual Studio Code (VS Code)
-- **Version Control:** Git & GitHub
-- **Practice Platform:** LeetCode
-- **Documentation:** Markdown
+- C Programming
+- Visual Studio Code
+- Git
+- GitHub
+- LeetCode
+- Markdown
 
 ## Learning Outcomes
 
-- Writing memory-safe C functions using `malloc`, `free`, pointers, and `struct`s.
-- Applying core DSA patterns: Two Pointers, Frequency Counting, Binary Search, Array-Based Stacks, and Linked List pointer manipulation.
-- Analyzing Time Complexity and Space Complexity in Big-O notation.
-- Maintaining clean topic-wise version control and documentation on GitHub.
+Working on this project helps me improve:
 
-## Future Goals
+- Logical thinking.
+- Algorithm design.
+- Time and space complexity analysis.
+- Debugging skills.
+- Data Structures and Algorithms.
 
-- Capture and add real LeetCode **Accepted** screenshots (`01-result.png`, etc.) for every completed problem.
-- Expand into additional topics such as **Queues**, **Recursion**, **Trees**, and **Sorting Algorithms**.
-- Gradually progress from Easy problems to Medium and Hard interview questions.
+## Future Improvements
 
----
-
-Track problem-by-problem completion in [PROGRESS.md](PROGRESS.md).
+I plan to continue adding more LeetCode problems across these folders and expanding the repository with additional Data Structures and Algorithms topics such as Queues, Recursion, Trees, Hashing, and Sorting Algorithms, along with Accepted submission screenshots for every completed solution.
