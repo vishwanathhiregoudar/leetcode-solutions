@@ -67,7 +67,15 @@ The main purpose of this repository is to:
    | 04 | 121 | Best Time to Buy and Sell Stock | [04-best-time-to-buy-and-sell-stock.c](./arrays-strings/04-best-time-to-buy-and-sell-stock.c) | [04-best-time-to-buy-and-sell-stock.md](./arrays-strings/04-best-time-to-buy-and-sell-stock.md) | Pending (`04-result.png`) |
    | 05 | 14 | Longest Common Prefix | [05-longest-common-prefix.c](./arrays-strings/05-longest-common-prefix.c) | [05-longest-common-prefix.md](./arrays-strings/05-longest-common-prefix.md) | Pending (`05-result.png`) |
 
-2. **[Basic Algorithms](./basic-algorithms/)** — Core searching techniques on sorted data including Binary Search and Search Insert Position.
+2. **[Basic Algorithms](./basic-algorithms/)** — Core searching and in-place two-pointer techniques:
+   - Iterative Binary Search on sorted arrays.
+   - In-place array compaction using two pointers.
+
+   | # | LeetCode # | Problem | C Solution | Documentation | Screenshot Status |
+   |---|---|---|---|---|---|
+   | 06 | 704 | Binary Search | [06-binary-search.c](./basic-algorithms/06-binary-search.c) | [06-binary-search.md](./basic-algorithms/06-binary-search.md) | Pending (`06-result.png`) |
+   | 07 | 283 | Move Zeroes | [07-move-zeroes.c](./basic-algorithms/07-move-zeroes.c) | [07-move-zeroes.md](./basic-algorithms/07-move-zeroes.md) | Pending (`07-result.png`) |
+
 3. **[Stacks](./stacks/)** — Last-In, First-Out (LIFO) stack-based problem solving demonstrated with Valid Parentheses.
 4. **[Linked Lists](./linked-lists/)** — Singly linked list pointer manipulation including Reverse Linked List and Merge Two Sorted Lists.
 
