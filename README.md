@@ -5,7 +5,7 @@ This repository contains my personal LeetCode problem-solving practice and codin
 ## Student Details
 
 - **Name:** Vishwanath T Hiregoudar
-- **USN:** `[Enter your USN here]`
+- **USN:** R25EF314
 - **Course:** Bachelor of Technology (B.Tech)
 - **Branch:** Computer Science and Engineering (CSE)
 - **University:** REVA University, Bengaluru
