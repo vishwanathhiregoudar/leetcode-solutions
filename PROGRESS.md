@@ -6,8 +6,9 @@ This file tracks the completion status of every LeetCode problem across **C Sour
 
 - **Arrays & Strings C Solutions:** 5 / 5 Completed
 - **Basic Algorithms C Solutions (`06`–`07`):** 2 / 2 Completed
-- **Accepted Screenshots:** 0 / 7 Pending (Arrays & Strings + Basic Algorithms)
-- **Total Numbered Portfolio C Problems:** 7 / 7 Completed
+- **Stacks C Solutions (`08`):** 1 / 1 Completed
+- **Accepted Screenshots:** 0 / 8 Pending (Arrays & Strings + Basic Algorithms + Stacks)
+- **Total Numbered Portfolio C Problems:** 8 / 8 Completed
 
 ## Arrays & Strings
 
@@ -26,6 +27,12 @@ This file tracks the completion status of every LeetCode problem across **C Sour
 | [06. Binary Search](./basic-algorithms/06-binary-search.c) | 704 | Basic Algorithms / Searching | Completed | Completed | Pending (`06-result.png`) |
 | [07. Move Zeroes](./basic-algorithms/07-move-zeroes.c) | 283 | Arrays / Two-Pointer Technique | Completed | Completed | Pending (`07-result.png`) |
 
+## Stacks
+
+| Problem | LeetCode Number | Topic | C Code | Documentation | Accepted Screenshot |
+|---|---|---|---|---|---|
+| [Valid Parentheses](./stacks/08-valid-parentheses.c) | 20 | Stack | Completed | Completed | Pending (`08-result.png`) |
+
 ## Other Topics
 
 | Problem | LeetCode # | Topic | C Source Code | Markdown Documentation | LeetCode Accepted Screenshot |
@@ -33,11 +40,10 @@ This file tracks the completion status of every LeetCode problem across **C Sour
 | [Search Insert Position](./basic-algorithms/search-insert-position.c) | 35 | Basic Algorithms | Completed | Completed | Pending (`search-insert-position-result.png`) |
 | [Reverse Linked List](./linked-lists/reverse-linked-list.c) | 206 | Linked Lists | Completed | Completed | Pending (`reverse-linked-list-result.png`) |
 | [Merge Two Sorted Lists](./linked-lists/merge-two-sorted-lists.c) | 21 | Linked Lists | Completed | Completed | Pending (`merge-two-sorted-lists-result.png`) |
-| [Valid Parentheses](./stacks/valid-parentheses.c) | 20 | Stacks | Completed | Completed | Pending (`valid-parentheses-result.png`) |
 
 ## Note on Preserved Reference Files
 
-Earlier Java reference files (`TwoSum.java`, `RemoveDuplicates.java`, `BestTimeToBuyAndSellStock.java`, `BinarySearch.java`, `SearchInsertPosition.java`, `ValidParentheses.java`, `ReverseLinkedList.java`, `MergeTwoSortedLists.java`) and `basic-algorithms/binary-search.c` remain preserved in their topic folders.
+Earlier Java reference files (`TwoSum.java`, `RemoveDuplicates.java`, `BestTimeToBuyAndSellStock.java`, `BinarySearch.java`, `SearchInsertPosition.java`, `ValidParentheses.java`, `ReverseLinkedList.java`, `MergeTwoSortedLists.java`), `basic-algorithms/binary-search.c`, and `stacks/valid-parentheses.c` remain preserved in their topic folders.
 
 ## How to Update Screenshot Status
 

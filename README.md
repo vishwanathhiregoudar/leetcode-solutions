@@ -76,7 +76,10 @@ The main purpose of this repository is to:
    | 06 | 704 | Binary Search | [06-binary-search.c](./basic-algorithms/06-binary-search.c) | [06-binary-search.md](./basic-algorithms/06-binary-search.md) | Pending (`06-result.png`) |
    | 07 | 283 | Move Zeroes | [07-move-zeroes.c](./basic-algorithms/07-move-zeroes.c) | [07-move-zeroes.md](./basic-algorithms/07-move-zeroes.md) | Pending (`07-result.png`) |
 
-3. **[Stacks](./stacks/)** — Last-In, First-Out (LIFO) stack-based problem solving demonstrated with Valid Parentheses.
+3. **[Stacks](./stacks/)** — Last-In, First-Out (LIFO) stack-based problem solving:
+   - Valid Parentheses – LeetCode 20 ([C Solution](./stacks/08-valid-parentheses.c) | [Markdown Documentation](./stacks/08-valid-parentheses.md) | Screenshot: Pending `08-result.png`)
+   - Implemented the Valid Parentheses problem using the Stack data structure. Opening brackets are pushed onto the stack, and closing brackets are checked against the most recently inserted opening bracket.
+
 4. **[Linked Lists](./linked-lists/)** — Singly linked list pointer manipulation including Reverse Linked List and Merge Two Sorted Lists.
 
 ## Technologies and Tools
