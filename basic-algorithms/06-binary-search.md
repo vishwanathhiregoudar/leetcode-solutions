@@ -56,3 +56,4 @@ nums = [-1, 0, 3, 5, 9, 12], target = 9
 ## What I Learned
 - How iterative binary search locates values in O(log n) time using `left`, `right`, and `mid` pointers.
 - Why `left + (right - left) / 2` is safer than `(left + right) / 2` in C.
+

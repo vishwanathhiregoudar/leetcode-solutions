@@ -35,3 +35,4 @@ int search(int* nums, int numsSize, int target) {
     /* Target was not found in the array */
     return -1;
 }
+
