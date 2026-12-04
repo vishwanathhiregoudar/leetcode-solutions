@@ -37,3 +37,4 @@ true
 # 10. What I Learned
 - How to use a fixed-size frequency array (`count[26]`) in C instead of sorting.
 - How ASCII arithmetic (`ch - 'a'`) maps lowercase letters cleanly to array indices.
+

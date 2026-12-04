@@ -1,27 +1,19 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-/* Standard LeetCode singly-linked list node definition */
 struct ListNode {
     int val;
     struct ListNode* next;
 };
 
-/**
- * LeetCode 206: Reverse Linked List
- * Expected LeetCode signature:
- * struct ListNode* reverseList(struct ListNode* head)
- */
 struct ListNode* reverseList(struct ListNode* head) {
     struct ListNode* prev = NULL;
     struct ListNode* current = head;
 
     while (current != NULL) {
-        // Save the rest of the list before reversing the link
         struct ListNode* nextNode = current->next;
         current->next = prev;
 
-        // Advance both pointers one step forward
         prev = current;
         current = nextNode;
     }
@@ -29,7 +21,6 @@ struct ListNode* reverseList(struct ListNode* head) {
     return prev;
 }
 
-/* Helper functions for local testing (omit below when submitting on LeetCode) */
 static struct ListNode* createNode(int val) {
     struct ListNode* node = (struct ListNode*)malloc(sizeof(struct ListNode));
     node->val = val;

@@ -40,3 +40,4 @@ true
 # 10. What I Learned
 - How to implement a clean, lightweight array-based stack in C.
 - Why pushing the expected closing bracket simplifies comparison logic.
+

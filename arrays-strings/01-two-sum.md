@@ -39,3 +39,4 @@ nums = [2, 7, 11, 15], target = 9
 # 10. What I Learned
 - How LeetCode C array functions return dynamically allocated arrays along with a `returnSize` pointer.
 - How to check all unique pairs in an array using nested loops and free allocated memory properly in C.
+

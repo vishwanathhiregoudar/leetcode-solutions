@@ -1,10 +1,5 @@
 #include <stdio.h>
 
-/**
- * LeetCode 35: Search Insert Position
- * Expected LeetCode signature:
- * int searchInsert(int* nums, int numsSize, int target)
- */
 int searchInsert(int* nums, int numsSize, int target) {
     int left = 0;
     int right = numsSize - 1;
@@ -21,11 +16,9 @@ int searchInsert(int* nums, int numsSize, int target) {
         }
     }
 
-    // If not found, 'left' points to the exact sorted insertion index
     return left;
 }
 
-/* Driver code for local testing (omit main when submitting on LeetCode) */
 int main(void) {
     int nums[] = {1, 3, 5, 6};
     int size = 4;

@@ -40,3 +40,4 @@ nums = [-1, 0, 3, 5, 9, 12], target = 9
 # 10. What I Learned
 - How binary search achieves O(log n) lookup time on sorted arrays.
 - Why `left + (right - left) / 2` is safer than `(left + right) / 2` in C.
+

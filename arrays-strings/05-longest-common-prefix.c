@@ -2,11 +2,6 @@
 #include <stdlib.h>
 #include <string.h>
 
-/**
- * LeetCode 14: Longest Common Prefix
- * Expected LeetCode signature:
- * char* longestCommonPrefix(char** strs, int strsSize)
- */
 char* longestCommonPrefix(char** strs, int strsSize) {
     if (strsSize == 0) {
         char* empty = (char*)malloc(1);
@@ -16,10 +11,8 @@ char* longestCommonPrefix(char** strs, int strsSize) {
         return empty;
     }
 
-    // Start by assuming the entire first string is the common prefix
     int prefixLen = (int)strlen(strs[0]);
 
-    // Compare the prefix with each remaining string and shrink it when needed
     for (int i = 1; i < strsSize; i++) {
         int j = 0;
         while (j < prefixLen && strs[i][j] != '\0' && strs[0][j] == strs[i][j]) {
@@ -32,7 +25,6 @@ char* longestCommonPrefix(char** strs, int strsSize) {
         }
     }
 
-    // Allocate a new null-terminated string of length prefixLen
     char* result = (char*)malloc((prefixLen + 1) * sizeof(char));
     if (result == NULL) {
         return NULL;
@@ -44,7 +36,6 @@ char* longestCommonPrefix(char** strs, int strsSize) {
     return result;
 }
 
-/* Driver code for local testing (omit main when submitting on LeetCode) */
 int main(void) {
     char* strs1[] = {"flower", "flow", "flight"};
     char* prefix1 = longestCommonPrefix(strs1, 3);

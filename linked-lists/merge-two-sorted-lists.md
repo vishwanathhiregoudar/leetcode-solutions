@@ -40,3 +40,4 @@ list1 = [1, 2, 4], list2 = [1, 3, 4]
 # 10. What I Learned
 - How a stack-allocated `dummy` sentinel node makes linked list merging cleaner in C.
 - How to splice sorted linked lists together using O(1) extra space.
+

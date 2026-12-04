@@ -37,3 +37,4 @@ s = ["h", "e", "l", "l", "o"]
 # 10. What I Learned
 - How the two-pointer technique reverses an array in-place without allocating extra memory.
 - How character arrays in C are passed as pointers and modified directly in functions.
+

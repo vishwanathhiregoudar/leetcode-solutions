@@ -1,19 +1,12 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-/* Standard LeetCode singly-linked list node definition */
 struct ListNode {
     int val;
     struct ListNode* next;
 };
 
-/**
- * LeetCode 21: Merge Two Sorted Lists
- * Expected LeetCode signature:
- * struct ListNode* mergeTwoLists(struct ListNode* list1, struct ListNode* list2)
- */
 struct ListNode* mergeTwoLists(struct ListNode* list1, struct ListNode* list2) {
-    // Stack-allocated dummy node avoids special cases for the merged head
     struct ListNode dummy;
     dummy.val = -1;
     dummy.next = NULL;
@@ -31,7 +24,6 @@ struct ListNode* mergeTwoLists(struct ListNode* list1, struct ListNode* list2) {
         tail = tail->next;
     }
 
-    // Attach whichever list still has remaining nodes
     if (list1 != NULL) {
         tail->next = list1;
     } else {
@@ -41,7 +33,6 @@ struct ListNode* mergeTwoLists(struct ListNode* list1, struct ListNode* list2) {
     return dummy.next;
 }
 
-/* Helper functions for local testing (omit below when submitting on LeetCode) */
 static struct ListNode* createNode(int val) {
     struct ListNode* node = (struct ListNode*)malloc(sizeof(struct ListNode));
     node->val = val;

@@ -38,3 +38,4 @@ nums = [1, 3, 5, 6], target = 2
 # 10. What I Learned
 - How binary search naturally finds the lower-bound insertion index when the target is absent.
 - Why `left` is always the correct fallback return value after `left > right`.
+
