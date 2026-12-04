@@ -1,8 +1,8 @@
 #include <stdlib.h>
 
 /*
- * LeetCode 1: Two Sum
- * Finds two distinct indices whose elements add up to target.
+ * LeetCode 1: Two Sum (Brute Force Approach)
+ * Uses two nested loops to find two distinct indices whose elements add up to target.
  * Caller is responsible for freeing the returned array.
  */
 int* twoSum(int* nums, int numsSize, int target, int* returnSize) {
@@ -10,23 +10,25 @@ int* twoSum(int* nums, int numsSize, int target, int* returnSize) {
         return NULL;
     }
 
+    /* Initialize returnSize to 0 by default */
+    *returnSize = 0;
+
     /* Handle invalid or too-small input arrays */
     if (nums == NULL || numsSize < 2) {
-        *returnSize = 0;
         return NULL;
     }
 
     /* Allocate memory for the 2 result indices */
     int* result = (int*)malloc(2 * sizeof(int));
     if (result == NULL) {
-        *returnSize = 0;
         return NULL;
     }
 
-    /* Check every unique pair (i, j) with j > i */
+    /* First loop selects the first element nums[i] */
     for (int i = 0; i < numsSize - 1; i++) {
+        /* Second loop checks every element nums[j] after index i so no element is reused */
         for (int j = i + 1; j < numsSize; j++) {
-            /* Cast to long long to prevent overflow on extreme int values */
+            /* Check if nums[i] + nums[j] equals target (cast avoids overflow) */
             if ((long long)nums[i] + nums[j] == target) {
                 result[0] = i;
                 result[1] = j;
@@ -36,8 +38,7 @@ int* twoSum(int* nums, int numsSize, int target, int* returnSize) {
         }
     }
 
-    /* No matching pair found */
-    *returnSize = 0;
+    /* No valid pair found; free allocated memory */
     free(result);
     return NULL;
 }

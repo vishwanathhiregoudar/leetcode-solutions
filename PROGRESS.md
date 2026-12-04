@@ -12,13 +12,13 @@ This file tracks the completion status of every LeetCode problem across **C Sour
 
 ## Arrays & Strings
 
-| Problem | LeetCode # | Topic | C Source Code | Markdown Documentation | LeetCode Accepted Screenshot |
+| Problem | LeetCode Number | Approach | C Code | Documentation | Accepted Screenshot |
 |---|---|---|---|---|---|
-| [01. Two Sum](./arrays-strings/01-two-sum.c) | 1 | Arrays | Completed | Completed | Pending (`01-result.png`) |
-| [02. Reverse String](./arrays-strings/02-reverse-string.c) | 344 | Strings / Two Pointers | Completed | Completed | Pending (`02-result.png`) |
-| [03. Valid Anagram](./arrays-strings/03-valid-anagram.c) | 242 | Strings / Frequency Counting | Completed | Completed | Pending (`03-result.png`) |
-| [04. Best Time to Buy and Sell Stock](./arrays-strings/04-best-time-to-buy-and-sell-stock.c) | 121 | Arrays / Greedy Algorithm | Completed | Completed | Pending (`04-result.png`) |
-| [05. Longest Common Prefix](./arrays-strings/05-longest-common-prefix.c) | 14 | Strings | Completed | Completed | Pending (`05-result.png`) |
+| [01. Two Sum](./arrays-strings/01-two-sum.c) | 1 | Brute Force | Completed | Completed | Pending (`01-result.png`) |
+| [02. Reverse String](./arrays-strings/02-reverse-string.c) | 344 | Two Pointers | Completed | Completed | Pending (`02-result.png`) |
+| [03. Valid Anagram](./arrays-strings/03-valid-anagram.c) | 242 | Frequency Counting | Completed | Completed | Pending (`03-result.png`) |
+| [04. Best Time to Buy and Sell Stock](./arrays-strings/04-best-time-to-buy-and-sell-stock.c) | 121 | Greedy | Completed | Completed | Pending (`04-result.png`) |
+| [05. Longest Common Prefix](./arrays-strings/05-longest-common-prefix.c) | 14 | Character Comparison | Completed | Completed | Pending (`05-result.png`) |
 
 ## Basic Algorithms
 

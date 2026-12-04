@@ -58,6 +58,7 @@ The main purpose of this repository is to:
    - Frequency counting.
    - Greedy stock profit calculation.
    - String comparison.
+   - **Two Sum – LeetCode 1** ([Markdown Documentation](./arrays-strings/01-two-sum.md)) — Approach: Brute Force using Nested Loops.
 
    | # | LeetCode # | Problem | C Solution | Documentation | Screenshot Status |
    |---|---|---|---|---|---|
